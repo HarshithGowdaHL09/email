@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    <link rel="stylesheet" href="css/landing.css">
+</head>
+
+<body>
+    <div class="landing-container">
+        <img src="assets/google-page.png" alt="Click to enter" class="landing-image" id="landingImage">
+    </div>
+
+    <script>
+        // Navigate to website.html on image click
+        document.getElementById('landingImage').addEventListener('click', function () {
+            window.location.href = 'website.html';
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Send a Message</title>
+    <link rel="stylesheet" href="css/website.css">
+</head>
+
+<body>
+    <div class="email-container">
+        <div class="email-card">
+            <h1 class="email-heading">Send a Message</h1>
+
+            <form class="email-form" id="emailForm">
+                <div class="form-group">
+                    <textarea id="messageText" name="message" placeholder="Type your message here..." required
+                        class="message-input"></textarea>
+                </div>
+
+                <button type="submit" class="send-button">Send Mail</button>
+
+                <div class="status-message" id="statusMessage"></div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/website.js"></script>
+    <script src="js/email.js"></script>
+</body>
+
+</html>
